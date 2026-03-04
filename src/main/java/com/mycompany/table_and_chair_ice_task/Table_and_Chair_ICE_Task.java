@@ -20,6 +20,6 @@ public class Table_and_Chair_ICE_Task {
         System.out.println(" X       X   X               X   X       X");
         System.out.println(" X       X   X               X   X       X");
         System.out.println("-------------------------------------------");
-        System.out.println("         TABLE & CHAIRS ACTIVITY          ");
+        System.out.println("          TABLE & CHAIRS ACTIVITY          ");
     }
 }
